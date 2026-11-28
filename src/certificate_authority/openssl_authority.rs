@@ -147,7 +147,7 @@ impl CertificateAuthority for OpensslAuthority {
 
         let certs = vec![
             self.gen_cert(authority)
-                .unwrap_or_else(|_| panic!("Failed to generate certificate for {}", authority)),
+                .unwrap_or_else(|e| panic!("Failed to generate certificate for {} ; {e:?}", authority)),
         ];
 
         let mut server_cfg = ServerConfig::builder_with_provider(Arc::clone(&self.provider))

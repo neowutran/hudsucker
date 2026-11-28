@@ -1,6 +1,6 @@
 [package]
 name = "neowutran-hudsucker-fork"
-version = "0.25.8"
+version = "0.25.9"
 edition = "2024"
 description = "MITM HTTP/S proxy"
 documentation = "https://docs.rs/hudsucker"
