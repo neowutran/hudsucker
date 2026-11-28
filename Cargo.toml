@@ -1,6 +1,6 @@
 [package]
 name = "neowutran-hudsucker-fork"
-version = "0.25.7"
+version = "0.25.8"
 edition = "2024"
 description = "MITM HTTP/S proxy"
 documentation = "https://docs.rs/hudsucker"
@@ -18,11 +18,11 @@ rustdoc-args = ["--cfg", "docsrs"]
 
 [dependencies]
 async-compression = { version = "0.4", features = ["tokio", "brotli", "gzip", "zlib", "zstd"], optional = true }
-bstr = "1.13"
+bstr = "1.14"
 futures = "0.3"
 http = "1.5"
 http-body-util = "0.1"
-hyper = "1.12"
+hyper = "1.13"
 hyper-rustls = { version = "0.27", default-features = false, features = ["ring", "tls12", "native-tokio", "http1", "rustls-platform-verifier"], optional = true }
 hyper-tls = { version = "0.6", optional = true }
 hyper-tungstenite = "0.30"
